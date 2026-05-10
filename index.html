@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ejercicios JavaScript</title>
+
+<link rel="stylesheet" href="vase.css">
+
+<script src="escrip.js" defer></script>
+
+</head>
+
+<body>
+
+<!-- ENCABEZADO -->
+<header class="encabezado">
+
+    <h1>📘 Ejercicios JavaScript Resueltos</h1>
+
+    <p class="subtitulo">
+        Actividad desarrollada en HTML, CSS y JavaScript
+    </p>
+
+</header>
+
+<!-- MENÚ LATERAL -->
+<div class="contenedor">
+
+<aside class="menu">
+
+</aside>
+
+<!-- CONTENIDO -->
+<main class="contenido">
+
+<!-- EJERCICIO 1 -->
+<section id="ej1" class="card">
+
+<h2>1. Suma de dos números</h2>
+
+<p>
+<strong>Enunciado:</strong>
+Crear una página HTML que permita sumar dos números.
+</p>
+
+<p>La suma de 15 + 8 es:</p>
+
+<div class="resultado" id="resultado1"></div>
+
+<script>
+
+let suma = 15 + 8;
+
+document.getElementById("resultado1").innerHTML =
+"Resultado: " + suma;
+
+</script>
+
+</section>
+
+<!-- EJERCICIO 2 -->
+<section id="ej2" class="card">
+
+<h2>2. Número par o impar</h2>
+
+<p>
+<strong>Enunciado:</strong>
+Evaluar si un número es par o impar.
+</p>
+
+<div class="resultado" id="resultado2"></div>
+
+<script>
+
+let numero = 12;
+
+if(numero % 2 == 0){
+
+document.getElementById("resultado2").innerHTML =
+"Resultado: El número 12 es PAR";
+
+}else{
+
+document.getElementById("resultado2").innerHTML =
+"Resultado: El número 12 es IMPAR";
+
+}
+
+</script>
+
+</section>
+
+<!-- EJERCICIO 3 -->
+<section id="ej3" class="card">
+
+<h2>3. Promedio de notas</h2>
+
+<p>
+<strong>Enunciado:</strong>
+Calcular el promedio de tres notas.
+</p>
+
+<p>Notas: 14, 16 y 18</p>
+
+<div class="resultado" id="resultado3"></div>
+
+<script>
+
+let n1 = 14;
+let n2 = 16;
+let n3 = 18;
+
+let promedio = (n1+n2+n3)/3;
+
+document.getElementById("resultado3").innerHTML =
+"Resultado: El promedio es " + promedio;
+
+</script>
+
+</section>
+
+<!-- EJERCICIO 4 -->
+<section id="ej4" class="card">
+
+<h2>4. Mayor o menor de edad</h2>
+
+<p>
+<strong>Enunciado:</strong>
+Mostrar si una persona es mayor o menor de edad.
+</p>
+
+<p>Edad ingresada: 20</p>
+
+<div class="resultado" id="resultado4"></div>
+
+<script>
+
+let edad = 20;
+
+if(edad >= 18){
+
+document.getElementById("resultado4").innerHTML =
+"Resultado: Mayor de edad";
+
+}else{
+
+document.getElementById("resultado4").innerHTML =
+"Resultado: Menor de edad";
+
+}
+
+</script>
+
+</section>
+
+<!-- EJERCICIO 5 -->
+<section id="ej5" class="card">
+
+<h2>5. Área de rectángulo</h2>
+
+<p><strong>Enunciado:</strong> Calcular el área de un rectángulo.</p>
+
+<div class="resultado" id="resultado5"></div>
+
+</section>
+
+<!-- EJERCICIO 6 -->
+<section id="ej6" class="card">
+
+<h2>6. Celsius a Fahrenheit</h2>
+
+<p><strong>Enunciado:</strong> Convertir grados Celsius a Fahrenheit.</p>
+
+<div class="resultado" id="resultado6"></div>
+
+</section>
+
+<!-- EJERCICIO 7 -->
+<section id="ej7" class="card">
+
+<h2>7. Descuento de producto</h2>
+
+<p><strong>Enunciado:</strong> Calcular descuento de un producto.</p>
+
+<div class="resultado" id="resultado7"></div>
+
+</section>
+
+<!-- EJERCICIO 8 -->
+<section id="ej8" class="card">
+
+<h2>8. Tabla de multiplicar</h2>
+
+<p><strong>Enunciado:</strong> Mostrar tabla del 7.</p>
+
+<div class="resultado" id="resultado8"></div>
+
+</section>
+
+<!-- EJERCICIO 9 -->
+<section id="ej9" class="card">
+
+<h2>9. Contar números pares</h2>
+
+<p><strong>Enunciado:</strong> Contar números pares de una lista.</p>
+
+<div class="resultado" id="resultado9"></div>
+
+</section>
+
+<!-- EJERCICIO 10 -->
+<section id="ej10" class="card">
+
+<h2>10. Rendimiento académico</h2>
+
+<p><strong>Enunciado:</strong> Evaluar rendimiento académico.</p>
+
+<div class="resultado" id="resultado10"></div>
+
+</section>
+
+</main>
+
+</div>
+
+</body>
+</html>
